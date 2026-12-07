@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /p/
+Disallow: /social/
 Sitemap: https://sitekeepers.co.uk/sitemap.xml
