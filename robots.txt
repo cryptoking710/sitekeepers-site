@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /p/
+Sitemap: https://sitekeepers.co.uk/sitemap.xml
