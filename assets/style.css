@@ -160,3 +160,6 @@ nav .btn.sm{white-space:nowrap}
 @media (max-width:520px){nav .logo img{height:32px}nav .btn.sm{padding:10px 14px;font-size:14px}}
 .xs{display:none}
 @media (max-width:520px){.lg{display:none}.xs{display:inline}}
+
+.tally-card{background:#fff;border-radius:20px;padding:22px 22px 6px}
+.final .formnote a{color:rgba(255,255,255,.8)}
