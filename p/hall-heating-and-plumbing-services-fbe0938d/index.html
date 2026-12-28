@@ -20,7 +20,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .logo{font-weight:900;font-size:20px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{width:34px;height:34px;border-radius:10px;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-style:normal;font-size:16px}
 nav a{text-decoration:none;color:var(--muted);margin-left:26px;font-weight:600;font-size:15px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 10px 30px -10px var(--acc)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 10px 30px -10px var(--acc)}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);box-shadow:none}
 .hero{padding:84px 0 70px;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 35%,transparent),transparent);pointer-events:none}
@@ -71,16 +71,19 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  .about,.revs{grid-template-columns:1fr}
  .gal{grid-template-columns:repeat(2,1fr)!important}
  nav{display:none}
+ header .btn{padding:10px 16px;font-size:15px}
+ header .logo{font-size:18px;line-height:1.15}
+ header .logo i{flex:none}
  .hero{padding:54px 0 40px}
  .hero .grid,.find{grid-template-columns:1fr}
- .svc,.steps{grid-template-columns:1fr}
+ .svc,.steps,.revs{grid-template-columns:1fr!important}
  .mob{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;justify-content:center}
  .mob .btn{width:100%;justify-content:center}
 }
 </style>
 </head>
 <body>
-<div class="pv">This is a <b>free preview</b> built by Site Keepers for Hall Heating and Plumbing Services from your public Google listing. Not live, not indexed. Available until 18 December 2026. <a href="https://sitekeepers.co.uk/optout.html">Remove it</a></div>
+<div class="pv">This is a <b>free preview</b> built by Site Keepers for Hall Heating and Plumbing Services from your public Google listing. Not live, not indexed. Available until 25 January 2027. <a href="https://sitekeepers.co.uk/optout.html">Remove it</a></div>
 <div id="site">
 <header><div class="wrap">
  <a class="logo" href="#"><i>H</i>Hall Heating and Plumbing Services</a>
@@ -91,8 +94,8 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
 <section class="hero photo" style="--hero:url(own-0.jpg)"><div class="wrap grid">
  <div>
   <p class="eyebrow">Plumbing and heating · King&#x27;s Lynn</p>
-  <h1>Warm homes and working taps in King&#x27;s Lynn.</h1>
-  <p class="lede">Boilers, heating and plumbing for homes around King&#x27;s Lynn. Call for a quote.</p>
+  <h1>Boilers and heating in King&#x27;s Lynn.</h1>
+  <p class="lede">Boilers, central heating and home electrics. Call for a quote.</p>
   <div class="ctas"><a class="btn" href="tel:+441553611252">Call for a quote: 01553 611252</a><a class="btn ghost" href="#find">Find us</a></div>
  </div>
  <div class="card">
@@ -110,14 +113,14 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  <p class="eyebrow">Services</p>
  <h2>What we do</h2>
  <p class="sub">Call us for anything you don't see here.</p>
- <div class="svc"><div class="card"><span class="n">01</span><h3>Boiler servicing</h3><p>Yearly services to keep your boiler safe and efficient.</p></div><div class="card"><span class="n">02</span><h3>Boiler repairs</h3><p>No heat or no hot water? Call us.</p></div><div class="card"><span class="n">03</span><h3>Central heating</h3><p>Radiators, valves, power flushing and controls.</p></div><div class="card"><span class="n">04</span><h3>Bathrooms</h3><p>Bathroom and shower fitting.</p></div><div class="card"><span class="n">05</span><h3>Leaks and repairs</h3><p>Taps, toilets, pipes and leaks fixed.</p></div><div class="card"><span class="n">06</span><h3>New installs</h3><p>New boilers and heating systems.</p></div></div>
+ <div class="svc" style="grid-template-columns:repeat(3,1fr)"><div class="card"><span class="n">01</span><h3>Boiler replacements</h3><p>Gas, oil and LPG boilers.</p></div><div class="card"><span class="n">02</span><h3>Breakdowns</h3><p>Boiler broken down? Call us.</p></div><div class="card"><span class="n">03</span><h3>Central heating</h3><p>Installation, maintenance and repairs.</p></div><div class="card"><span class="n">04</span><h3>Power flushing</h3><p>Ask us about flushing your system.</p></div><div class="card"><span class="n">05</span><h3>Home electrics</h3><p>Domestic electrical repairs, testing and installation.</p></div><div class="card"><span class="n">06</span><h3>Air conditioning</h3><p>Units supplied and fitted.</p></div></div>
 </div></section>
 
-<section id="about"><div class="wrap about"><div><p class="eyebrow">About us</p><h2>Hall Heating and Plumbing Services</h2><p class="own">Welcome to Hall Heating &amp; Plumbing Services Ltd. We specialise in gas, oil and LPG boiler replacements, breakdowns and central heating repairs. We also undertake all domestic electrical repairs, testing and installation. Situated in Kings Lynn, we work within the surrounding local areas. Our expertise include the installation, maintenance and repairs of central heating, boilers, power flushing and more. We also offer our services to landlords, letting agents, new builds contracts, What ever your requirements we can assist. All our engineers work to the highest standards and will ensure you receive a service that is second to none.</p></div><div class="pic" style="--pic:url(own-3.jpg)"></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><div class="revs" style="margin-top:30px"><div class="card"><div class="stars">★★★★★</div><p>“These guys were great. Turned up when they said they would . Did what they said they would . Worked around any problems arising without any fuss. Kept me informed throughout. And tidied up afterwards . All very nice people too! Strongly recommend”</p><span class="who">Andy H., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Fantastic work by a fantastic company. Second time using Hall Heating for a boiler installation. Their attention to detail, communication and professionalism make them a pleasure to deal with. Thank you!”</p><span class="who">Scott H., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Alex arrived 8am on the dot, and set about the work required. With a busy household and two attention seeking dogs, Alex just cracked on. Never stopped all day until the job was completed to fill satisfaction. He kept us informed of each task, explaining things in simple terms. Clean, efficient and extremely polite. Would highly recommend Hall Heating to neighbours.”</p><span class="who">The S., Google review</span></div></div><p class="src">From our Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Hall%20Heating%20and%20Plumbing%20Services&amp;query_place_id=ChIJXcvGk56L10cRxh6cNcx0hy8" target="_blank" rel="noopener">Read them all on Google</a></p></div></section>
+<section id="about"><div class="wrap about"><div><p class="eyebrow">About us</p><h2>Hall Heating and Plumbing Services</h2><p class="own">Welcome to Hall Heating &amp; Plumbing Services Ltd. We specialise in gas, oil and LPG boiler replacements, breakdowns and central heating repairs. We also undertake all domestic electrical repairs, testing and installation. Situated in Kings Lynn, we work within the surrounding local areas. Our expertise include the installation, maintenance and repairs of central heating, boilers, power flushing and more. We also offer our services to landlords, letting agents, new builds contracts, What ever your requirements we can assist. All our engineers work to the highest standards and will ensure you receive a service that is second to none.</p></div><div class="pic" style="--pic:url(own-3.jpg)"></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><div class="revs" style="margin-top:30px;grid-template-columns:repeat(3,1fr)"><div class="card"><div class="stars">★★★★★</div><p>“These guys were great. Turned up when they said they would . Did what they said they would . Worked around any problems arising without any fuss. Kept me informed throughout. And tidied up afterwards . All very nice people too! Strongly recommend”</p><span class="who">Andy H., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Fantastic work by a fantastic company. Second time using Hall Heating for a boiler installation. Their attention to detail, communication and professionalism make them a pleasure to deal with. Thank you!”</p><span class="who">Scott H., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Our old boiler broke and this company came to our help within days. The new boiler fitted within 2 weeks. The young man who fitted the boiler was well mannered hard working and professional 👏 would definitely recommend this company 👌 thank u”</p><span class="who">Victoria W., Google review</span></div></div><p class="src">From our Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Hall%20Heating%20and%20Plumbing%20Services&amp;query_place_id=ChIJXcvGk56L10cRxh6cNcx0hy8" target="_blank" rel="noopener">Read them all on Google</a></p></div></section>
 <section id="how"><div class="wrap">
  <p class="eyebrow">How it works</p>
  <h2>Simple from start to finish</h2>
- <div class="steps" style="margin-top:30px"><div class="card"><b>1</b><h3 style="font-size:19px">Get in touch</h3><p style="color:var(--muted)">Call or message with the problem.</p></div><div class="card"><b>2</b><h3 style="font-size:19px">Quote</h3><p style="color:var(--muted)">We tell you the price before we start.</p></div><div class="card"><b>3</b><h3 style="font-size:19px">Sorted</h3><p style="color:var(--muted)">Work done, mess cleared up.</p></div></div>
+ <div class="steps" style="margin-top:30px"><div class="card"><b>1</b><h3 style="font-size:19px">Get in touch</h3><p style="color:var(--muted)">Call or message with the problem.</p></div><div class="card"><b>2</b><h3 style="font-size:19px">Quote</h3><p style="color:var(--muted)">Ask us for a price.</p></div><div class="card"><b>3</b><h3 style="font-size:19px">Book in</h3><p style="color:var(--muted)">Agree a day for the work.</p></div></div>
 </div></section>
 
 <section id="find"><div class="wrap">
@@ -132,10 +135,10 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  </div>
 </div></section>
 
-<footer><div class="wrap">© 2026 Hall Heating &amp; Plumbing Services Ltd. Preview website by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</div></footer>
+<footer><div class="wrap">© 2027 Hall Heating &amp; Plumbing Services Ltd. Preview website by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</div></footer>
 <div class="mob"><a class="btn" href="tel:+441553611252">Call for a quote: 01553 611252</a></div>
 </div>
 <div class="expired" id="expired"><div><h2>This preview has ended.</h2><p class="sub" style="margin:12px auto">It was a free website preview for Hall Heating and Plumbing Services by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</p></div></div>
-<script>if(Date.now()>1797638340000){document.getElementById('site').remove();document.querySelector('.pv').remove();document.getElementById('expired').style.display='grid'}</script>
+<script>if(Date.now()>1800921540000){document.getElementById('site').remove();document.querySelector('.pv').remove();document.getElementById('expired').style.display='grid'}</script>
 </body>
 </html>

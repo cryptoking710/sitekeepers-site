@@ -20,7 +20,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .logo{font-weight:900;font-size:20px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{width:34px;height:34px;border-radius:10px;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-style:normal;font-size:16px}
 nav a{text-decoration:none;color:var(--muted);margin-left:26px;font-weight:600;font-size:15px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 10px 30px -10px var(--acc)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 10px 30px -10px var(--acc)}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);box-shadow:none}
 .hero{padding:84px 0 70px;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 35%,transparent),transparent);pointer-events:none}
@@ -71,16 +71,19 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  .about,.revs{grid-template-columns:1fr}
  .gal{grid-template-columns:repeat(2,1fr)!important}
  nav{display:none}
+ header .btn{padding:10px 16px;font-size:15px}
+ header .logo{font-size:18px;line-height:1.15}
+ header .logo i{flex:none}
  .hero{padding:54px 0 40px}
  .hero .grid,.find{grid-template-columns:1fr}
- .svc,.steps{grid-template-columns:1fr}
+ .svc,.steps,.revs{grid-template-columns:1fr!important}
  .mob{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;justify-content:center}
  .mob .btn{width:100%;justify-content:center}
 }
 </style>
 </head>
 <body>
-<div class="pv">This is a <b>free preview</b> built by Site Keepers for ADB Electrical from your public Google listing. Not live, not indexed. Available until 18 December 2026. <a href="https://sitekeepers.co.uk/optout.html">Remove it</a></div>
+<div class="pv">This is a <b>free preview</b> built by Site Keepers for ADB Electrical from your public Google listing. Not live, not indexed. Available until 11 January 2027. <a href="https://sitekeepers.co.uk/optout.html">Remove it</a></div>
 <div id="site">
 <header><div class="wrap">
  <a class="logo" href="#"><i>A</i>ADB Electrical</a>
@@ -91,8 +94,8 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
 <section class="hero photo" style="--hero:url(hero.jpg)"><div class="wrap grid">
  <div>
   <p class="eyebrow">Electrician · Wisbech</p>
-  <h1>Safe, tidy electrical work in Wisbech.</h1>
-  <p class="lede">Wiring, fuse boards, lighting and testing for homes and businesses. Call for a quote.</p>
+  <h1>Electrics and solar in Wisbech.</h1>
+  <p class="lede">Homes, industrial and commercial. Call for a quote.</p>
   <div class="ctas"><a class="btn" href="tel:+447740856771">Call for a quote: 07740 856771</a><a class="btn ghost" href="#find">Find us</a></div>
  </div>
  <div class="card">
@@ -110,7 +113,7 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  <p class="eyebrow">Services</p>
  <h2>What we do</h2>
  <p class="sub">Call us for anything you don't see here.</p>
- <div class="svc"><div class="card"><span class="n">01</span><h3>Rewires</h3><p>Full and part rewires, done tidily.</p></div><div class="card"><span class="n">02</span><h3>Fuse boards</h3><p>Consumer unit upgrades.</p></div><div class="card"><span class="n">03</span><h3>Lighting</h3><p>Indoor, outdoor and LED lighting.</p></div><div class="card"><span class="n">04</span><h3>Sockets and switches</h3><p>Extra sockets, moves and replacements.</p></div><div class="card"><span class="n">05</span><h3>Testing</h3><p>Electrical safety checks and certificates.</p></div><div class="card"><span class="n">06</span><h3>Fault finding</h3><p>Tripping power or a dead circuit? We will track it down.</p></div></div>
+ <div class="svc" style="grid-template-columns:repeat(3,1fr)"><div class="card"><span class="n">01</span><h3>Electrical installations</h3><p>Domestic, industrial and commercial.</p></div><div class="card"><span class="n">02</span><h3>Solar and storage</h3><p>Solar PV and electrical energy storage.</p></div><div class="card"><span class="n">03</span><h3>EV chargers</h3><p>Call us for a quote on a charger.</p></div><div class="card"><span class="n">04</span><h3>Fuse boxes</h3><p>Call us about a new fuse box.</p></div><div class="card"><span class="n">05</span><h3>Media walls</h3><p>Design and installation.</p></div><div class="card"><span class="n">06</span><h3>EICR certificates</h3><p>Call to book an inspection.</p></div></div>
 </div></section>
 
 <section id="about"><div class="wrap about"><div><p class="eyebrow">About us</p><h2>ADB Electrical</h2><p class="own">Founded out of a pure passion for our trade. Our goals, our ambitions, our inspirations, all come together to form a truly amazing small family run company that all of us are proud to be a part of and we still continue to slowly grow our team to provide the absolute best service possible for our customers old and new.
@@ -119,11 +122,11 @@ Domestic, Industrial and Commercial installations.
 Solar PV and Electrical energy storage.
 EV chargers.
 Media wall design and installations.
-EICR certificates.</p></div><div class="pic" style="--pic:url(about.jpg)"></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><div class="revs" style="margin-top:30px"><div class="card"><div class="stars">★★★★★</div><p>“We wouldn&#x27;t hesitate to use ADB again. Aaron and his team are friendly, neat and tidy. Really happy with the system they installed for us.”</p><span class="who">Julie B., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Great work on installing a new fuse box and outdoor 32 Amp power supply. Aaron ensured that an estimate was issued quickly and his guys did a good job with minimal disruption and left everything clean and tidy. Would definitely recommend.”</p><span class="who">Paul W., Google review</span></div></div><p class="src">From our Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=ADB%20Electrical%20Ltd&amp;query_place_id=ChIJATV8JMz310cR45U7gp7Kx9w" target="_blank" rel="noopener">Read them all on Google</a></p></div></section>
+EICR certificates.</p></div><div class="pic" style="--pic:url(about.jpg)"></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><div class="revs" style="margin-top:30px;grid-template-columns:repeat(3,1fr)"><div class="card"><div class="stars">★★★★★</div><p>“We wouldn&#x27;t hesitate to use ADB again. Aaron and his team are friendly, neat and tidy. Really happy with the system they installed for us.”</p><span class="who">Julie B., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Aaron and Luke quoted quickly and thoroughly. We had lots of little jobs to do plus put electrics to shed. They came on time, were friendly, helpful and cleaned and tidied once finished. Would highly recommend.”</p><span class="who">Gillian W., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“Great work on installing a new fuse box and outdoor 32 Amp power supply. Aaron ensured that an estimate was issued quickly and his guys did a good job with minimal disruption and left everything clean and tidy. Would definitely recommend.”</p><span class="who">Paul W., Google review</span></div></div><p class="src">From our Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=ADB%20Electrical%20Ltd&amp;query_place_id=ChIJATV8JMz310cR45U7gp7Kx9w" target="_blank" rel="noopener">Read them all on Google</a></p></div></section>
 <section id="how"><div class="wrap">
  <p class="eyebrow">How it works</p>
  <h2>Simple from start to finish</h2>
- <div class="steps" style="margin-top:30px"><div class="card"><b>1</b><h3 style="font-size:19px">Get in touch</h3><p style="color:var(--muted)">Call or message with the job.</p></div><div class="card"><b>2</b><h3 style="font-size:19px">Quote</h3><p style="color:var(--muted)">A clear price before we start.</p></div><div class="card"><b>3</b><h3 style="font-size:19px">Done</h3><p style="color:var(--muted)">Tested, tidied and explained.</p></div></div>
+ <div class="steps" style="margin-top:30px"><div class="card"><b>1</b><h3 style="font-size:19px">Get in touch</h3><p style="color:var(--muted)">Call or message with the job.</p></div><div class="card"><b>2</b><h3 style="font-size:19px">Quote</h3><p style="color:var(--muted)">Ask us for a price.</p></div><div class="card"><b>3</b><h3 style="font-size:19px">Book in</h3><p style="color:var(--muted)">Agree a day for the work.</p></div></div>
 </div></section>
 
 <section id="find"><div class="wrap">
@@ -138,10 +141,10 @@ EICR certificates.</p></div><div class="pic" style="--pic:url(about.jpg)"></div>
  </div>
 </div></section>
 
-<footer><div class="wrap">© 2026 ADB Electrical Ltd. Preview website by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</div></footer>
+<footer><div class="wrap">© 2027 ADB Electrical Ltd. Preview website by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</div></footer>
 <div class="mob"><a class="btn" href="tel:+447740856771">Call for a quote: 07740 856771</a></div>
 </div>
 <div class="expired" id="expired"><div><h2>This preview has ended.</h2><p class="sub" style="margin:12px auto">It was a free website preview for ADB Electrical by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</p></div></div>
-<script>if(Date.now()>1797638340000){document.getElementById('site').remove();document.querySelector('.pv').remove();document.getElementById('expired').style.display='grid'}</script>
+<script>if(Date.now()>1799711940000){document.getElementById('site').remove();document.querySelector('.pv').remove();document.getElementById('expired').style.display='grid'}</script>
 </body>
 </html>

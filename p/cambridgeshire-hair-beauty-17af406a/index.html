@@ -20,7 +20,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .logo{font-weight:900;font-size:20px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{width:34px;height:34px;border-radius:10px;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-style:normal;font-size:16px}
 nav a{text-decoration:none;color:var(--muted);margin-left:26px;font-weight:600;font-size:15px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 10px 30px -10px var(--acc)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--acc-ink);font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 10px 30px -10px var(--acc)}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);box-shadow:none}
 .hero{padding:84px 0 70px;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 35%,transparent),transparent);pointer-events:none}
@@ -71,16 +71,19 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  .about,.revs{grid-template-columns:1fr}
  .gal{grid-template-columns:repeat(2,1fr)!important}
  nav{display:none}
+ header .btn{padding:10px 16px;font-size:15px}
+ header .logo{font-size:18px;line-height:1.15}
+ header .logo i{flex:none}
  .hero{padding:54px 0 40px}
  .hero .grid,.find{grid-template-columns:1fr}
- .svc,.steps{grid-template-columns:1fr}
+ .svc,.steps,.revs{grid-template-columns:1fr!important}
  .mob{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;justify-content:center}
  .mob .btn{width:100%;justify-content:center}
 }
 </style>
 </head>
 <body>
-<div class="pv">This is a <b>free preview</b> built by Site Keepers for Cambridgeshire Hair &amp; Beauty from your public Google listing. Not live, not indexed. Available until 1 January 2027. <a href="https://sitekeepers.co.uk/optout.html">Remove it</a></div>
+<div class="pv">This is a <b>free preview</b> built by Site Keepers for Cambridgeshire Hair &amp; Beauty from your public Google listing. Not live, not indexed. Available until 25 January 2027. <a href="https://sitekeepers.co.uk/optout.html">Remove it</a></div>
 <div id="site">
 <header><div class="wrap">
  <a class="logo" href="#"><i>C</i>Cambridgeshire Hair &amp; Beauty</a>
@@ -92,7 +95,7 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  <div>
   <p class="eyebrow">Hair and beauty · March</p>
   <h1>Look and feel your best in March.</h1>
-  <p class="lede">A friendly local salon. Call or message to book your appointment.</p>
+  <p class="lede">Hair and beauty in March. Call to book your appointment.</p>
   <div class="ctas"><a class="btn" href="tel:+447709202675">Call to book: 07709 202675</a><a class="btn ghost" href="#find">Find us</a></div>
  </div>
  <div class="card">
@@ -110,10 +113,10 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
  <p class="eyebrow">Services</p>
  <h2>What we do</h2>
  <p class="sub">Call us for anything you don't see here.</p>
- <div class="svc"><div class="card"><span class="n">01</span><h3>Cuts and styling</h3><p>Cuts, blow dries and styling.</p></div><div class="card"><span class="n">02</span><h3>Colour</h3><p>Colour, highlights and toners.</p></div><div class="card"><span class="n">03</span><h3>Treatments</h3><p>Treatments to keep hair healthy.</p></div><div class="card"><span class="n">04</span><h3>Beauty</h3><p>Brows, lashes and nails.</p></div><div class="card"><span class="n">05</span><h3>Special occasions</h3><p>Hair and make-up for the big day.</p></div><div class="card"><span class="n">06</span><h3>Gift vouchers</h3><p>Ask us about vouchers.</p></div></div>
+ <div class="svc" style="grid-template-columns:repeat(3,1fr)"><div class="card"><span class="n">01</span><h3>Hair colouring</h3><p>Ask us about your colour.</p></div><div class="card"><span class="n">02</span><h3>Blow dries</h3><p>Call to book your blow dry.</p></div><div class="card"><span class="n">03</span><h3>Curly haircuts</h3><p>Cut to suit your curls.</p></div><div class="card"><span class="n">04</span><h3>Swedish massage</h3><p>Call to book a massage.</p></div><div class="card"><span class="n">05</span><h3>Paraffin wax treatment</h3><p>Call to book a treatment.</p></div></div>
 </div></section>
 
-<section id="about"><div class="wrap about"><div><p class="eyebrow">About us</p><h2>Cambridgeshire Hair &amp; Beauty</h2><p class="own">Embark on a journey of transformation at Cambridgeshire Hair and Beauty in March. Revel in the artistry of Hair Coloring, where your tresses become a canvas of vibrant hues. Experience the allure of a professional Blow Dry, sculpting your locks into a masterpiece. Our skilled hands craft Curly Haircuts that embrace your unique style. Beyond hair, immerse yourself in relaxation with a rejuvenating Swedish Massage and a lavish Paraffin Wax Treatment. At Cambridgeshire Hair and Beauty, we merge expertise with indulgence, redefining beauty with every touch. Unveil a new you in the heart of March.</p></div><div class="pic" style="--pic:url(own-0.jpg)"></div></div></section><section id="work"><div class="wrap"><p class="eyebrow">Our work</p><h2>A look at what we do</h2><div class="gal" style="margin-top:30px;grid-template-columns:repeat(4,1fr)"><div style="background-image:url(own-1.jpg)"></div><div style="background-image:url(own-2.jpg)"></div><div style="background-image:url(own-3.jpg)"></div><div style="background-image:url(own-5.jpg)"></div></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><div class="revs" style="margin-top:30px"><div class="card"><div class="stars">★★★★★</div><p>“I have been going here for quite a while, Abbie takes her time and listens to what you want, if there were 10 stars I would give her them all.”</p><span class="who">Nichola M., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“I had my hair done by Lisa this morning and as always she did my hair just as i wanted completely different colour and cut i’m so happy with it . I’ve been going to the salon for 10 months and wouldn’t want to go anywhere else. Always made to feel welcome”</p><span class="who">debbie e., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“I have had 2 hair appointments there and was really pleased with the outcome , a lovely little place with a variety of treatments on offer . Easy access and parking would definitely recommend .”</p><span class="who">Julie k., Google review</span></div></div><p class="src">From our Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Cambridgeshire%20Hair%20%26%20Beauty&amp;query_place_id=ChIJV_vmeIwH2EcRCC9bZ8LsXLg" target="_blank" rel="noopener">Read them all on Google</a></p></div></section>
+<section id="about"><div class="wrap about"><div><p class="eyebrow">About us</p><h2>Cambridgeshire Hair &amp; Beauty</h2><p class="own">Embark on a journey of transformation at Cambridgeshire Hair and Beauty in March. Revel in the artistry of Hair Coloring, where your tresses become a canvas of vibrant hues. Experience the allure of a professional Blow Dry, sculpting your locks into a masterpiece. Our skilled hands craft Curly Haircuts that embrace your unique style. Beyond hair, immerse yourself in relaxation with a rejuvenating Swedish Massage and a lavish Paraffin Wax Treatment. At Cambridgeshire Hair and Beauty, we merge expertise with indulgence, redefining beauty with every touch. Unveil a new you in the heart of March.</p></div><div class="pic" style="--pic:url(own-0.jpg)"></div></div></section><section id="work"><div class="wrap"><p class="eyebrow">Our work</p><h2>A look at what we do</h2><div class="gal" style="margin-top:30px;grid-template-columns:repeat(4,1fr)"><div style="background-image:url(own-1.jpg)"></div><div style="background-image:url(own-2.jpg)"></div><div style="background-image:url(own-3.jpg)"></div><div style="background-image:url(own-5.jpg)"></div></div></div></section><section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say</h2><div class="revs" style="margin-top:30px;grid-template-columns:repeat(3,1fr)"><div class="card"><div class="stars">★★★★★</div><p>“I have been going here for quite a while, Abbie takes her time and listens to what you want, if there were 10 stars I would give her them all.”</p><span class="who">Nichola M., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“I had my hair done by Lisa this morning and as always she did my hair just as i wanted completely different colour and cut i’m so happy with it . I’ve been going to the salon for 10 months and wouldn’t want to go anywhere else. Always made to feel welcome”</p><span class="who">debbie e., Google review</span></div><div class="card"><div class="stars">★★★★★</div><p>“I have had 2 hair appointments there and was really pleased with the outcome , a lovely little place with a variety of treatments on offer . Easy access and parking would definitely recommend .”</p><span class="who">Julie k., Google review</span></div></div><p class="src">From our Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Cambridgeshire%20Hair%20%26%20Beauty&amp;query_place_id=ChIJV_vmeIwH2EcRCC9bZ8LsXLg" target="_blank" rel="noopener">Read them all on Google</a></p></div></section>
 <section id="how"><div class="wrap">
  <p class="eyebrow">How it works</p>
  <h2>Simple from start to finish</h2>
@@ -127,15 +130,15 @@ footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px sol
   <div class="card"><span style="color:var(--muted)">Call</span><a class="big" href="tel:+447709202675">07709 202675</a><a class="btn" href="tel:+447709202675">Call to book</a>
    <p style="margin-top:22px;color:var(--muted)">Address</p><p style="font-weight:700;font-size:18px">11B Gaul Rd, March PE15 9RF</p>
    <a class="btn ghost" style="margin-top:14px" href="https://www.google.com/maps/search/?api=1&amp;query=Cambridgeshire%20Hair%20%26%20Beauty&amp;query_place_id=ChIJV_vmeIwH2EcRCC9bZ8LsXLg" target="_blank" rel="noopener">Open in Google Maps</a>
-   <div class="chips"><span>Women-owned</span><span>Accessible parking</span><span>Drinks while you wait</span><span>Customer toilet</span><span>Appointments recommended</span><span>Cards accepted</span><span>Child friendly</span><span>Free street parking</span></div></div>
+   <div class="chips"><span>Women-owned</span><span>Accessible parking</span><span>Drinks while you wait</span><span>Customer toilet</span><span>By appointment</span><span>Cards accepted</span><span>Child friendly</span><span>Free street parking</span></div></div>
   <div class="card hours"><span style="color:var(--muted)">Opening hours</span><div style="margin-top:8px"><div class="row" data-d="0"><span>Monday</span><b>9am – 6pm</b></div><div class="row" data-d="1"><span>Tuesday</span><b>9am – 6pm</b></div><div class="row" data-d="2"><span>Wednesday</span><b>9am – 5pm</b></div><div class="row" data-d="3"><span>Thursday</span><b>11am – 8pm</b></div><div class="row" data-d="4"><span>Friday</span><b>9am – 5pm</b></div><div class="row" data-d="5"><span>Saturday</span><b>9am – 4pm</b></div><div class="row" data-d="6"><span>Sunday</span><b>Closed</b></div></div><script>(function(){var d=(new Date().getDay()+6)%7;var r=document.querySelector('.hours .row[data-d="'+d+'"]');if(r)r.className+=" today"})()</script></div>
  </div>
 </div></section>
 
-<footer><div class="wrap">© 2026 Cambridgeshire Hair and Beauty Ltd. Preview website by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</div></footer>
+<footer><div class="wrap">© 2027 Cambridgeshire Hair and Beauty Ltd. Preview website by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</div></footer>
 <div class="mob"><a class="btn" href="tel:+447709202675">Call to book: 07709 202675</a></div>
 </div>
 <div class="expired" id="expired"><div><h2>This preview has ended.</h2><p class="sub" style="margin:12px auto">It was a free website preview for Cambridgeshire Hair &amp; Beauty by <a href="https://sitekeepers.co.uk">Site Keepers</a>.</p></div></div>
-<script>if(Date.now()>1798847940000){document.getElementById('site').remove();document.querySelector('.pv').remove();document.getElementById('expired').style.display='grid'}</script>
+<script>if(Date.now()>1800921540000){document.getElementById('site').remove();document.querySelector('.pv').remove();document.getElementById('expired').style.display='grid'}</script>
 </body>
 </html>
